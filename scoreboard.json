@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Luca",
+    "date": "2026-09-05",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Luca",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 5000
+      },
+      {
+        "name": "Gesichert Unbequem",
+        "place": 2,
+        "buyins": 2,
+        "finalStack": 0
+      },
+      {
+        "name": "Tobi",
+        "place": 3,
+        "buyins": 2,
+        "finalStack": 0
+      }
+    ],
+    "details": {
+      "handsPlayed": 17,
+      "biggestPot": 3050,
+      "biggestPotWinnerNames": "Luca",
+      "durationMinutes": 10
+    }
+  },
+  {
+    "name": "Tobi",
+    "date": "2026-09-05",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Tobi",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 1050
+      },
+      {
+        "name": "Johannes",
+        "place": 2,
+        "buyins": 1,
+        "finalStack": 950
+      }
+    ],
+    "details": {
+      "handsPlayed": 3,
+      "biggestPot": 1020,
+      "biggestPotWinnerNames": "Tobi",
+      "durationMinutes": 4
+    }
+  },
+  {
+    "name": "Stan",
+    "date": "2026-09-06",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Stan",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 3230
+      },
+      {
+        "name": "Johannes",
+        "place": 2,
+        "buyins": 1,
+        "finalStack": 2770
+      }
+    ],
+    "details": {
+      "handsPlayed": 66,
+      "biggestPot": 4870,
+      "biggestPotWinnerNames": "Stan & Adrian",
+      "durationMinutes": 45
+    }
+  },
+  {
+    "name": "Gesichert Unbequem",
+    "date": "2026-09-08",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Gesichert Unbequem",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 5000
+      },
+      {
+        "name": "Adrian",
+        "place": 2,
+        "buyins": 2,
+        "finalStack": 0
+      }
+    ],
+    "details": {
+      "handsPlayed": 24,
+      "biggestPot": 4790,
+      "biggestPotWinnerNames": "Gesichert Unbequem",
+      "durationMinutes": 13
+    }
+  },
+  {
+    "name": "Alex",
+    "date": "2026-09-09",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Alex",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 2900
+      }
+    ],
+    "details": {
+      "handsPlayed": 30,
+      "biggestPot": 3140,
+      "biggestPotWinnerNames": "Adrian & Alex",
+      "durationMinutes": 25
+    }
+  },
+  {
+    "name": "Adrian",
+    "date": "2026-09-12",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Adrian",
+        "place": 1,
+        "buyins": 1,
+        "finalStack": 5840
+      },
+      {
+        "name": "Jonas",
+        "place": 2,
+        "buyins": 1,
+        "finalStack": 0
+      },
+      {
+        "name": "Tobi",
+        "place": 3,
+        "buyins": 2,
+        "finalStack": 0
+      }
+    ],
+    "details": {
+      "handsPlayed": 31,
+      "biggestPot": 4760,
+      "biggestPotWinnerNames": "Adrian",
+      "durationMinutes": 22
+    }
+  },
+  {
+    "name": "Tobi",
+    "date": "2026-09-15",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Tobi",
+        "place": 1,
+        "buyins": 2,
+        "finalStack": 1940
+      }
+    ],
+    "details": {
+      "handsPlayed": 37,
+      "biggestPot": 1940,
+      "biggestPotWinnerNames": "Tobi",
+      "durationMinutes": 23
+    }
+  },
+  {
+    "name": "Gesichert Unbequem",
+    "date": "2026-09-25",
+    "source": "online",
+    "standings": [
+      {
+        "name": "Gesichert Unbequem",
+        "place": 1,
+        "buyins": 2,
+        "finalStack": 3000
+      },
+      {
+        "name": "Johannes",
+        "place": 2,
+        "buyins": 2,
+        "finalStack": 0
+      }
+    ],
+    "details": {
+      "handsPlayed": 13,
+      "biggestPot": 6890,
+      "biggestPotWinnerNames": "Jonas",
+      "durationMinutes": 8
+    }
+  },
+  {
+    "name": "Johannes",
+    "date": "2026-10-30",
+    "source": "manual"
+  }
+]
