@@ -1,7 +1,7 @@
 {
   "name": "Pokerabend Gametool",
   "short_name": "Pokerabend",
-  "description": "Equity-Trainer, Bot-Game, Online-Poker und Event-Planung für den Pokerabend",
+  "description": "Equity-Trainer, Bot-Game, Event-Planung und Scoreboard für den Pokerabend",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

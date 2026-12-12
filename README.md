@@ -1,46 +1,37 @@
-# Pokerabend Preparing Tool
+# Pokerabend Gametool
 
 *by Tobi*
 
-Ein kleines Browser-Tool zum Trainieren des Kartengefühls für Texas Hold'em. Wähle eine Starthand, teile Flop, Turn und River aus und sieh live, wie sich deine Gewinnwahrscheinlichkeit über die Straßen entwickelt.
-
-Läuft komplett im Browser, ohne Server, ohne Installation, ohne Account.
-
-## Nutzen
-
-Einfach den Link öffnen — funktioniert auf dem Handy genauso wie am Rechner:
+Browser-Tool rund um den Pokerabend: Equity trainieren, gegen Bots üben und den Vor-Ort-Abend organisieren. Läuft komplett im Browser über GitHub Pages: ohne eigenen Server, ohne Installation, ohne Account. Auf dem Handy lässt es sich als App zum Startbildschirm hinzufügen.
 
 **[👉 Tool öffnen](https://tweilandlpz.github.io/pokerabend-tool/)**
 
-## Was das Tool macht
+## Modi
 
-- **Starthand wählen**: 13×13-Raster mit allen 169 Starthand-Kombinationen (Paare, suited, offsuit).
-- **Echte Simulation statt Tabelle**: Die Gewinnchance wird per Monte-Carlo-Simulation mit einem vollständigen 7-Karten-Hand-Evaluator berechnet — nicht aus einer vorgefertigten Tabelle abgelesen.
-- **Flop / Turn / River austeilen**: Karten werden nacheinander aufgedeckt, die Equity wird nach jedem Schritt neu berechnet — die bereits ausgeteilten Karten bleiben dabei fix.
-- **Gegneranzahl & Position einstellbar**: Equity gegen 1–8 zufällige Gegnerhände, plus eine grobe, positionsbasierte Handlungsempfehlung (UTG bis BB, jeweils mit Erklärung).
-- **Pot-Odds-Rechner**: Optionales Feld für Pot-Größe und Einsatz, relevant für die Big-Blind-Verteidigung.
-- **Handtipps**: Kurze, kategoriebasierte Tipps zur gewählten Starthand (Premium-Pärchen, suited Connector, Ass-x usw.).
+- **Live-Equity-Modus**: Starthand und Board wählen (manuell oder per Kamera-Scan) und die Gewinnwahrscheinlichkeit per Monte-Carlo-Simulation gegen 1–8 Gegner berechnen. Dazu gibt es Positions-Heuristik, Pot Odds und Tipps zur Starthand.
+- **Bot-Game**: Texas Hold'em gegen 1–5 Bots (einfach oder schwer), mit Side-Pots, Showdown und Equity-Anzeige.
+- **Live Event Planung**: Blind-Timer mit editierbarem Zeitplan und Vollbild, Spielerliste mit Buy-ins und Platzierungen, Payout-Rechner und Export als Text (z. B. für WhatsApp). Die Daten werden lokal im Browser gespeichert.
+- **Scoreboard**: Pokerabend-Siege inklusive der früheren Online-Runden, gelesen aus `scoreboard.json`.
 
-## Einordnung — was das Tool nicht ist
+## Scoreboard pflegen
 
-- Die Simulation rechnet gegen **zufällige** Gegnerhände, nicht gegen realistische Ranges. Das ist reine Kartenwahrscheinlichkeit, keine Range-Equity wie bei einem GTO-Solver (z. B. PioSolver, GTO Wizard).
-- Die Handlungsempfehlung ist eine einfache Faustregel-Heuristik nach Position, kein Solver-Ergebnis. Sie berücksichtigt weder Stack-Tiefe noch Tischdynamik noch echtes Postflop-Spiel.
-- Gedacht zum **Trainieren zuhause**, nicht als Live-Hilfe am Tisch — Equity-Software während des Spiels ist an so gut wie jedem Tisch ohnehin nicht erlaubt.
+1. Im Tool auf der Startseite unter „Vor-Ort-Pokerabend eintragen“ den Sieg erfassen. Er wird zunächst nur auf diesem Gerät gespeichert.
+2. „scoreboard.json herunterladen“ klicken.
+3. Hier im Repo **Add file → Upload files**, die Datei hochladen (sie überschreibt die alte) und committen.
+4. Nach etwa einer Minute ist der Eintrag für alle sichtbar. Die lokale Kopie wird automatisch entfernt.
 
-## Für die Gruppe hosten (GitHub Pages)
+Einträge korrigieren oder löschen: `scoreboard.json` direkt auf GitHub bearbeiten.
 
-Falls der Link oben noch nicht funktioniert oder das Tool an einem neuen Ort liegen soll:
+**Hinweis:** `scoreboard.json` ist öffentlich lesbar. Bitte nur Vornamen oder Spitznamen eintragen.
 
-1. Neues Repository auf GitHub anlegen (**Public**).
-2. Die Datei `poker_equity_trainer.html` hochladen und dabei in **`index.html`** umbenennen.
-3. Unter **Settings → Pages** als Quelle den `main`-Branch, Ordner `/ (root)` auswählen und speichern.
-4. Nach ca. 1 Minute ist die Seite live unter `https://DEIN-USERNAME.github.io/REPO-NAME/`.
-5. Diesen Link in die Gruppe schicken.
+## Online-Modus (archiviert)
+
+Bis Dezember 2026 gab es einen Online-Mehrspielermodus mit eigenem WebSocket-Server. Der Server wurde abgeschaltet. Den letzten Stand mit Online-Modus findest du im Branch `online-modus-v1`.
 
 ## Update
 
-Um eine neue Version zu veröffentlichen: einfach die `index.html` im Repository durch die aktualisierte Datei ersetzen (Upload → gleicher Dateiname → Commit). Der Link bleibt gleich, nur der Inhalt ändert sich.
+Neue Version veröffentlichen: `index.html` im Repo durch die aktualisierte Datei ersetzen (Upload mit gleichem Dateinamen, dann Commit). Der Link bleibt gleich.
 
-## Technik (für Interessierte)
+## Technik
 
-Eine einzige HTML-Datei, kein Framework, kein Build-Schritt. Die Handbewertung läuft vollständig client-seitig in JavaScript (Poker-Hand-Evaluator + Monte-Carlo-Simulation über alle 21 möglichen 5-aus-7-Kartenkombinationen). Es werden keine Daten irgendwohin gesendet — alles passiert lokal im Browser der Person, die die Seite öffnet.
+Eine einzige HTML-Datei, kein Framework, kein Build-Schritt. Handbewertung, Simulation und Bot-Logik laufen client-seitig in JavaScript. Spieldaten verlassen den Browser nicht. Externe Abrufe gibt es nur für Schriftarten (Google Fonts) und, ausschließlich beim Kamera-Scan, für die Texterkennungs-Bibliothek Tesseract.js (jsDelivr).
